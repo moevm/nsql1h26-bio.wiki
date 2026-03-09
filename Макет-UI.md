@@ -1,1 +1,2 @@
-<img width="7548" height="4405" alt="Бд_макет" src="https://github.com/user-attachments/assets/3382a918-1301-4ac8-af5a-6afae492afa9" />
+
+![Бд_макет1](https://github.com/user-attachments/assets/8079d361-88c6-43af-962b-a79730f40a0c)
